@@ -106,18 +106,18 @@ class Calculadora:
             return(sum(digits))
 
         
-        except IsStr as error:
-            return (f'{error}\nValor Ingresado Erroneo: {temporal}')
+        except IsStr as tipo_dato:
+            return (f'{tipo_dato}\nValor Ingresado Erroneo: {temporal}')
 
         except ValueError as error:
             return (f'{error}')
 
-        except ZeroDivisionError as error:
-            return (f'{error}.\nIntentaste dividir entre 0')
+        except ZeroDivisionError as zero_division:
+            return (f'{zero_division}.\nIntentaste dividir entre 0')
 
 
 
 
+a = Calculadora()
 
-
-
+print(a.calculadora("1/a"))
