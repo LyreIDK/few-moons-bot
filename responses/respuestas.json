@@ -1,6 +1,9 @@
 {
-    "errores": {
-        "tipo_dato": [
+    "error_general": [
+        "Umm, algo salio mal de mi parte. Hasta los seres perfectos nos equivocamos a veces"
+    ],
+
+    "error_entrada": [
             "¿Neta creíste que escribir letras en una calculadora iba a hacer magia, genio?",
             "Pon un número, animal, que el teclado no tiene la culpa de tu falta de sinapsis.",
             "Qué ternura ver que intentas sumar palabras como si tu cerebro hiciera sinapsis.",
@@ -101,9 +104,9 @@
             "Qué nivel de desatino para una operación de kinder.",
             "Si el error te sorprendió, entonces estás peor de lo que pensaba.",
             "En resumen: pusiste letras donde van números y quedaste como payaso."
-        ],
+    ],
 
-        "zero_division": [
+    "zero_division": [
             "¿Dividir entre cero? Qué ganas de demostrar que la primaria te pasó de largo, genio.",
             "Pon otro divisor, animal, que el cero no reparte nada ni aunque le ruegues.",
             "¿En serio creíste que dividir entre cero iba a abrir el portal del infinito? Qué ternura.",
@@ -206,12 +209,9 @@
             "¿Se te resbaló el criterio o siempre divides entre la nada?",
             "No calculo disparates, campeón; pon un número que sí divida.",
             "Qué nivel de desastre intentar dividir entre cero y esperar aplausos."
-        ]
-    },
+    ],
 
-    
-    "menciones": {
-        "vacias": [
+    "vacias": [
             "Dígame, estoy aquí para ayudarte.",
             "No tengo tiempo, escribe ya.",
             "¿Hola? Estoy aquí para ayudarte, no para leer tu mente.",
@@ -312,7 +312,37 @@
             "Escribe ya, cabrón, que no tengo tiempo que tirar a la basura.",
             "Estoy aquí para ayudarte, pero ya suéltalo.",
             "No tengo tiempo, escribe ya, que esto ya se alargó demasiado."
-        ]
-    }
+    ],
+
+    "sin_sentido": [
+            "Que? sacate el mote de la boca {usuario}, que no se te entiende nada. Prueba con escribir `ayuda`, haber si te sirve de algo",
+            "Mis circuitos no comprenden la rareza que acabas de soltar. Ni yo, un algoritmo avanzado, entiendo tu idioma ancestral"
+    ],
+
+    "operacion_invalida": [
+        "Que intentabas hacer? {usuario}. Que la alarma de errores me salta como loca",
+        "Bueno, al menos me ayudastes a comprobar algo: La funcion contra errores si que es resistente",
+        "Si tuvieras que elegir entre dos vacas... espera, ese no era el tema. Sea cual sea el error que cometiste, no lo vuelvas a hacer te lo pido"
+    ],
+
+    "numero_muy_grande": [
+        "Nyaaa~. {usuario}-kun, e-espera. Esa entrada es demasiado grande para mi >///<",
+        "Un momento, no se que cosas te quepan a ti, pero a mi no me metes ese numerote ni de chiste",
+        "Mmmm, nop, ese numero es muuuuy grande. Prueba a bajarlo mas que no soy kim kardashian (XD nota: borrar esto)"
+    ],
+
+    "argumentos_invalidos": [
+        "Escribe bien, pendejo. Que no el autocorrector de tu dispositivo",
+        "Creo que le faltan datos a tu peticion, o eres asi de menso. Solo se que cualquiera de las dos es verdad",
+        "Awiwiwi *sigue comiendo*"
+    ],
+
+    "resultado": [
+        "Felicidades, el resultado es **{resultado}**. Sientete orgulloso de ser un retardado",
+        "mmm, 7? Naaah no te creas, el resultado es **{resultado}**",
+        "Para sopresa de nadie (salvo de ti mismo), el resultado da **{resultado}**",
+        "**{resultado}**"
+    ]
+
 
 }

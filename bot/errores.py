@@ -1,6 +1,6 @@
 
 class Errores(Exception):
-    clave = "errores"
+    clave = "error_general"
 
 class DivisionEntreCero(Errores):
     clave = "zero_division"
@@ -12,3 +12,5 @@ class TipoEntradaIncorrecto(Errores):
 class NumeroMuyGrande(Errores):
     clave = "numero_muy_grande"
 
+class OperacionInvalida(Errores):
+    clave = "operacion_invalida"

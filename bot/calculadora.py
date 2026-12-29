@@ -3,7 +3,7 @@ import math
 import operator
 import re
 
-from errores import DivisionEntreCero, TipoEntradaIncorrecto, NumeroMuyGrande
+from errores import DivisionEntreCero, TipoEntradaIncorrecto, NumeroMuyGrande, OperacionInvalida
 
 LARGO = 200
 DIGITOS = 100
@@ -27,7 +27,7 @@ def calcular(expresion: str):
     texto = _normalizar(expresion)
 
     if not texto or len(texto) > LARGO:
-        raise TipoEntradaIncorrecto
+        raise OperacionInvalida
 
     try:
         arbol = ast.parse(texto, mode='eval')
@@ -36,8 +36,10 @@ def calcular(expresion: str):
         raise DivisionEntreCero from None
     except OverflowError:
         raise NumeroMuyGrande from None
-    except (SyntaxError, ValueError, RecursionError):
-        raise TipoEntradaIncorrecto from None
+    except (SyntaxError, RecursionError):
+        raise OperacionInvalida from None
+    except ValueError:
+        raise TipoEntradaIncorrecto
 
 def formatear(numero: int|float):
     if isinstance(numero, int):
@@ -69,7 +71,7 @@ def _evaluar(nodo: ast.AST):
 
 def _validar(valor):
     if isinstance(valor, complex):
-        raise TipoEntradaIncorrecto
+        raise OperacionInvalida
     if abs(valor) > 10 ** DIGITOS:
         raise NumeroMuyGrande
     return valor
