@@ -315,14 +315,14 @@
     ],
 
     "sin_sentido": [
-            "Que? sacate el mote de la boca {usuario}, que no se te entiende nada. Prueba con escribir `ayuda`, haber si te sirve de algo",
-            "Mis circuitos no comprenden la rareza que acabas de soltar. Ni yo, un algoritmo avanzado, entiendo tu idioma ancestral"
+            "Que? sacate el mote de la boca {usuario}, que no se te entiende nada. Prueba con escribir `soy_tonto` y me apiado de tí",
+            "Mis circuitos no comprenden la rareza que acabas de soltar, pero si escribes `soy_tonto` te ayudare con gusto"
     ],
 
     "operacion_invalida": [
         "Que intentabas hacer? {usuario}. Que la alarma de errores me salta como loca",
         "Bueno, al menos me ayudastes a comprobar algo: La funcion contra errores si que es resistente",
-        "Si tuvieras que elegir entre dos vacas... espera, ese no era el tema. Sea cual sea el error que cometiste, no lo vuelvas a hacer te lo pido"
+        "Si tuvieras que elegir entre dos vacas... espera, ese no era el tema. No sé que hiciste, pero no lo vuelvas a hacer"
     ],
 
     "numero_muy_grande": [
@@ -332,8 +332,8 @@
     ],
 
     "argumentos_invalidos": [
-        "Escribe bien, pendejo. Que no el autocorrector de tu dispositivo",
-        "Creo que le faltan datos a tu peticion, o eres asi de menso. Solo se que cualquiera de las dos es verdad",
+        "Escribe bien, pendejo. Que no soy el autocorrector de tu dispositivo",
+        "Creo que le faltan datos a tu peticion, o eres asi de idiota. Solo se que cualquiera de las dos es verdad",
         "Awiwiwi *sigue comiendo*"
     ],
 
@@ -342,6 +342,18 @@
         "mmm, 7? Naaah no te creas, el resultado es **{resultado}**",
         "Para sopresa de nadie (salvo de ti mismo), el resultado da **{resultado}**",
         "**{resultado}**"
+    ],
+
+    "sin_permiso": [
+        "AYUDA, UN RETARDADITO INTENTA INGRESAR A MIS COMANDOS PRIVADOS SIN SER MI AMO!!!",
+        "Mmmmm nop, ese comando es únicamente para mi dueño",
+        "Hey hey, hasta ahí nomás subnormal, no te pases de la raya con comandos a los que no tienes acceso",
+        "Si me dieran una moneda por cada vez que alguien intenta ejecutar comandos sin permiso, no trabajaría como bot de medio tiempo",
+        "Yo, una deidad entre las mugres como tú, no tengo porque responder a tu comando, ser inferior sin permisos",
+        "Claro, *EJECUTANDO COMANDO*, listo. Ahora largate hijo que estoy ocupado",
+        "Vaya vaya, intentando jugar a ser mi Amo y ejecutar lo prohibido, pues te salio mal porque te odio y nada cambiara eso",
+        "SixsevenSixsevenSixsevenSixseven...",
+        "Solo hay dos personas a las que adoro, mi Amo y ArbusGOD, y solo uno de ellos puede ejecutar ese comando"
     ]
 
 
