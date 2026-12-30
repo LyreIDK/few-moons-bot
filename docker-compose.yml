@@ -1,0 +1,7 @@
+service:
+  bot:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    volumes:
+      - ./responses:/app/responses:ro
