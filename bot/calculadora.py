@@ -3,7 +3,7 @@ import math
 import operator
 import re
 
-from errores import DivisionEntreCero, TipoEntradaIncorrecto, NumeroMuyGrande, OperacionInvalida
+from .errores import DivisionEntreCero, TipoEntradaIncorrecto, NumeroMuyGrande, OperacionInvalida
 
 LARGO = 200
 DIGITOS = 100
@@ -26,8 +26,10 @@ UNARIO = {
 def calcular(expresion: str):
     texto = _normalizar(expresion)
 
-    if not texto or len(texto) > LARGO:
+    if not texto:
         raise OperacionInvalida
+    if len(texto) > LARGO:
+        raise NumeroMuyGrande
 
     try:
         arbol = ast.parse(texto, mode='eval')
@@ -39,7 +41,7 @@ def calcular(expresion: str):
     except (SyntaxError, RecursionError):
         raise OperacionInvalida from None
     except ValueError:
-        raise TipoEntradaIncorrecto
+        raise TipoEntradaIncorrecto from None
 
 def formatear(numero: int|float):
     if isinstance(numero, int):
@@ -48,7 +50,7 @@ def formatear(numero: int|float):
 
 def _normalizar(texto: str):
     
-    texto = texto.strip().replace("^", "**").replace("x", "*").replace("÷", "/")
+    texto = texto.strip().replace("^", "**").replace("x", "*").replace("÷", "/").replace(",", ".")
     texto = re.sub(r"(?<= [\d)])\s*[xX]\s*(?=[\d(])", "*", texto)
     texto = re.sub(r"(?<=\d), (?=\d),", ".", texto)
 
