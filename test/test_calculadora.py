@@ -29,7 +29,3 @@ class TestCalculadora(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-
-    probar = TestCalculadora()
-    probar.test_operaciones
-    probar.test_errores
