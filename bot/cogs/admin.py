@@ -15,6 +15,9 @@ class Admin(commands.Cog):
     async def recargar(self, ctx: commands.Context):
         try:
             self.bot.respuestas.cargar()
+            ruleta = getattr(self.bot, "respuestas_ruleta", None)
+            if ruleta:
+                ruleta.cargar()
         except(OSError, ValueError) as error:
             await ctx.send(f"No se pudo recargar el json. {error}")
         else:

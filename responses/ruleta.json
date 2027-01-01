@@ -1,0 +1,120 @@
+{
+  "reglas": [
+    "Bienvenidos a la ruleta. Yo pongo las reglas, ustedes ponen las malas decisiones. Una combinación bastante predecible.",
+    "Hoy tienen el privilegio de jugar bajo mi supervisión. Procuren no decepcionarme demasiado."
+  ],
+  "reglas_bot": [
+    "También voy a jugar. No es muy justo para ustedes, pero tampoco voy a rebajar mis estándares por consideración.",
+    "Me uno a la partida. Disfruten de la oportunidad de perder contra algo superior."
+  ],
+  "ronda": [
+    "Recámara nueva. Presten atención, no pienso educarlos dos veces.",
+    "A recargar. La información ya fue proporcionada; su incapacidad para retenerla no es problema mío.",
+    "Nueva ronda. Una sola explicación debería bastar para cualquier ser mínimamente funcional."
+  ],
+  "ronda_bot": [
+    "Recámara nueva. Ya la memoricé. No todos tenemos que hacer el mismo esfuerzo.",
+    "A recargar. Yo ya sé lo que hay. Ustedes tienen memoria, supuestamente.",
+    "Nueva ronda. Intenten recordar algo por una vez. Sé que es mucho pedir."
+  ],
+  "turno": [
+    "Te toca, {usuario}. Intenta tomar una decisión que no me haga perder la fe en la humanidad.",
+    "{usuario}, es tu turno. Tómate tu tiempo, aunque dudo que eso mejore el resultado.",
+    "Adelante, {usuario}. Demuestra que eres capaz de algo más que ocupar espacio."
+  ],
+  "jugador_normal_propio": [
+    "{usuario} se apunta y sobrevive. Increíble. Hasta los errores pueden salir bien de vez en cuando.",
+    "Clic. {usuario} sigue intacto. La suerte tiene un sentido del humor bastante cuestionable."
+  ],
+  "jugador_normal_ajeno": [
+    "{usuario} apunta a {objetivo} y no ocurre nada. Dos decisiones cuestionables en una sola jugada. Admirable.",
+    "Clic. {objetivo} sobrevive y {usuario} pierde el turno. Una demostración impecable de incompetencia."
+  ],
+  "jugador_penalizado_propio": [
+    "{usuario} decide castigarse solo. No voy a juzgarlo, ya bastante tiene consigo mismo.",
+    "Autogol de {usuario}. Si la intención era decepcionarme, misión cumplida."
+  ],
+  "jugador_penalizado_ajeno": [
+    "{usuario} acaba de perjudicar a {objetivo}. Qué bonito ver cómo la estupidez también puede ser compartida.",
+    "¡Magnífico! {objetivo} recibe el regalito de {usuario}. La amistad sigue perdiendo valor."
+  ],
+  "bot_normal": [
+    "Nada. Evidentemente, la recámara tampoco se atreve a contradecirme.",
+    "Clic. Sigo intacto. Empiezo a pensar que hasta el azar reconoce mi superioridad."
+  ],
+  "bot_penalizado": [
+    "Ah. Un pequeño inconveniente estadístico. No confundan esto con una derrota.",
+    "Interesante. El azar acaba de cometer una falta de respeto bastante grave.",
+    "Disfruten este acontecimiento histórico. No todos los días presencian algo semejante."
+  ],
+  "bot_decide_propio": [
+    "Me elijo a mí mismo. La confianza es una virtud que claramente no se les ha transmitido.",
+    "Yo mismo. Si voy a tomar una decisión, al menos que sea una digna de recordar."
+  ],
+  "bot_decide_ajeno": [
+    "{objetivo}, te he elegido. Considera esto una contribución mía a tu desarrollo personal.",
+    "Te toca, {objetivo}. No es nada personal. Bueno, tampoco es que me caigas especialmente bien.",
+    "Mis cálculos apuntan a ti, {objetivo}. No cuestiones a una inteligencia superior."
+  ],
+  "eliminado": [
+    "{usuario} queda fuera. Su participación fue breve, aunque tampoco prometía demasiado.",
+    "Adiós, {usuario}. No te preocupes, tu ausencia difícilmente alterará el nivel de la partida."
+  ],
+  "abandono": [
+    "{usuario} huye de la partida. Qué manera tan elaborada de admitir la inferioridad.",
+    "{usuario} abandona. Seguramente tiene asuntos más importantes que perder contra mí."
+  ],
+  "bot_pierde": [
+    "Eliminado. Exijo una investigación inmediata. Esto tiene todas las características de un sabotaje.",
+    "He decidido concederles una victoria. No veo otra explicación para semejante resultado."
+  ],
+  "bot_gana": [
+    "Victoria mía. No diré que era predecible, porque no quiero humillarlos más de lo necesario.",
+    "He ganado. Pueden aplaudir, guardar silencio o intentar comprender lo que acaba de pasar."
+  ],
+  "victoria": [
+    "Gana {usuario}. Felicidades, hasta un reloj descompuesto acierta dos veces al día.",
+    "{usuario} es el último en pie. Disfruta tu victoria; probablemente sea lo más interesante que hagas hoy."
+  ],
+  "cancelada": [
+    "Sala cancelada. Qué decepción. Ni siquiera fueron capaces de llegar a una derrota digna.",
+    "Se suspende la partida. Al parecer, el valor era un requisito demasiado exigente."
+  ],
+  "expirada": [
+    "Diez minutos sin actividad. Supongo que pensar en su siguiente movimiento los dejó exhaustos.",
+    "Nadie se mueve. Cierro la partida; no tengo intención de administrar una sala de espera para cadáveres intelectuales."
+  ],
+  "partida_inexistente": [
+    "Esa partida ya no existe. Igual que las esperanzas que tenía sobre tus capacidades."
+  ],
+  "partida_en_curso": [
+    "Llegaste tarde. La partida ya empezó, aunque tampoco es que tu presencia fuera indispensable."
+  ],
+  "partida_llena": [
+    "Ya son cuatro. No hay espacio para más jugadores, y mucho menos para más incompetencia."
+  ],
+  "ya_participa": [
+    "Ya estás dentro. ¿También necesitas que te recuerde las cosas que acabas de hacer?"
+  ],
+  "no_participa": [
+    "No estás jugando. Puedes observar en silencio y aprender algo, si todavía estás a tiempo."
+  ],
+  "solo_creador": [
+    "Esa función está reservada para quien creó la sala. No todos pueden tener autoridad, entiéndelo."
+  ],
+  "faltan_jugadores": [
+    "Se necesitan al menos dos jugadores. Hasta yo tengo ciertos límites para entretenerme."
+  ],
+  "no_es_tu_turno": [
+    "Tranquilo. Todavía no te toca arruinar nada."
+  ],
+  "objetivo_invalido": [
+    "Ese objetivo ya no está disponible. Intenta mantenerte al día, por favor."
+  ],
+  "accion_caducada": [
+    "Demasiado tarde. La oportunidad pasó mientras decidías qué hacer con tu existencia."
+  ],
+  "error_general": [
+    "Algo ha fallado. Qué extraño, por un momento pensé que el problema eras tú. Aunque todavía es una posibilidad."
+  ]
+}

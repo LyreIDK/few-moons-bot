@@ -8,8 +8,9 @@ CLAVES = (
 )
 
 class Respuestas:
-    def __init__(self, ruta: Path):
+    def __init__(self, ruta: Path, claves: tuple[str, ...] = CLAVES):
         self.ruta = ruta
+        self.claves = claves
         self._datos = {}
         self.cargar()
 
@@ -31,7 +32,7 @@ class Respuestas:
                 raise ValueError(f"'{clave}' debe de ser un texto")
             datos[clave] = frases
 
-        faltan = [c for c in CLAVES if c not in datos]
+        faltan = [c for c in self.claves if c not in datos]
 
         if faltan:
             raise ValueError(f"Faltan claves en el json de respuestas: {', '.join(faltan)}")
