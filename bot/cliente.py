@@ -11,16 +11,17 @@ log = logging.getLogger(__name__)
 
 class ñuisiBot(commands.Bot):
     def __init__(self, config: Config):
+        intents = discord.Intents.default()
+        intents.message_content = True
 
         super().__init__(
 
-            command_prefix = commands.when_mentioned,
-            intents = discord.Intents.default(),
+            command_prefix = commands.when_mentioned_or("!", "."),
+            intents = intents,
             allowed_mentions = discord.AllowedMentions.none(),
             help_command = None,
             strip_after_prefix = True
         )
-
         self.respuestas = Respuestas(config.ruta_respuesta)
 
     async def setup_hook(self):

@@ -315,8 +315,9 @@
     ],
 
     "sin_sentido": [
-            "Que? sacate el mote de la boca {usuario}, que no se te entiende nada. Prueba con escribir `soy_tonto` y me apiado de tí",
-            "Mis circuitos no comprenden la rareza que acabas de soltar, pero si escribes `soy_tonto` te ayudare con gusto"
+            "Que? sacate el mote de la boca {usuario}, que no se te entiende nada. Prueba con escribir `.soy_tonto` y me apiado de tí",
+            "Mis circuitos no comprenden la rareza que acabas de soltar, pero si escribes `.soy_tonto` te ayudare con gusto",
+            "Aun estoy en BETA, asi que no entiendo muy bien tu taka taka. Usa `.soy_tonto` si quieres, no sé, no me importa"
     ],
 
     "operacion_invalida": [
@@ -328,7 +329,10 @@
     "numero_muy_grande": [
         "Nyaaa~. {usuario}-kun, e-espera. Esa entrada es demasiado grande para mi >///<",
         "Un momento, no se que cosas te quepan a ti, pero a mi no me metes ese numerote ni de chiste",
-        "Mmmm, nop, ese numero es muuuuy grande. Prueba a bajarlo mas que no soy kim kardashian (XD nota: borrar esto)"
+        "Mmmm, nop, ese numero es muuuuy grande. Prueba a bajarlo mas que no soy kim kardashian (XD nota: borrar esto)",
+        "n-nyAAAA?! ¿¡qué clase de número es ese!? >/// ¡n-no es que no pueda calcularlo! ¡es que mi cerebro tiene límites, baka!",
+        "n-no puedo... ¡NO PUEDO! El tamaño de ese cálculo está atacando mi estabilidad mental ¡Y SOY UN BOT!",
+        "e-espera... necesito más RAM... y quizá un abrazo... ¡PERO OLVIDA LO ÚLTIMO!"
     ],
 
     "argumentos_invalidos": [

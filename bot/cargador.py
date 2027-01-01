@@ -23,7 +23,7 @@ class Respuestas:
         datos = {}
 
         for clave, valor in respuestas.items():
-            frases = [clave] if isinstance(valor, str) else valor
+            frases = [valor] if isinstance(valor, str) else valor
 
             if (not isinstance(frases, list) or not frases
                 or not all(isinstance(f, str) and f.strip() for f in frases)):

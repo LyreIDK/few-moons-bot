@@ -15,7 +15,7 @@ class General(commands.Cog):
 
         if mensage.content.strip() in (f"<@{botsito}>", f"<@!{botsito}>"):
             await mensage.reply(self.bot.respuestas.obtener(
-                "vacia", usuario = mensage.author.display_name
+                "vacias", usuario = mensage.author.display_name
             ))
 
     @commands.hybrid_command(name = "soy_tonto", description = "Lista de comandos")

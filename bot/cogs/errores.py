@@ -1,6 +1,6 @@
 import logging
 from discord.ext import commands
-from ...bot.errores import Errores
+from bot.errores import Errores
 
 log = logging.getLogger(__name__)
 

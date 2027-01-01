@@ -1,5 +1,5 @@
 from discord.ext import commands 
-from ...bot.calculadora import calcular, formatear
+from bot.calculadora import calcular, formatear
 
 class Calculadora(commands.Cog):
     def __init__(self, bot):
